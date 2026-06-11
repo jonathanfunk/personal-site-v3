@@ -1,4 +1,11 @@
 const projects = [
+  {
+		link: 'https://www.whalesvancouver.com/',
+		title: 'Wild Whales Vancouver',
+		description: 'Whale watching tour company based in Vancouver, BC',
+		thumbnail: '/images/thumbnail-whales-vancouver.webp',
+		year: 2026,
+	},
 	{
 		link: 'https://breakawayrvrentals.com/',
 		title: 'Breakaway RV Rentals',
@@ -19,14 +26,6 @@ const projects = [
 		description: 'RV rental company based in Salinas, California',
 		thumbnail: '/images/thumbnail-monterey-bay-rv-rentals.webp',
 		year: 2024,
-	},
-	{
-		link: 'https://tradepros.ca/',
-		title: 'TradePros',
-		description:
-			'A project management office with a focus on construction shop drawings and quantity surveys',
-		thumbnail: '/images/thumbnail-trade-pros.webp',
-		year: 2023,
 	},
 	{
 		link: 'https://growwithconfidence.ca/',
