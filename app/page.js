@@ -61,16 +61,10 @@ export default function Home() {
 							About Me
 						</h2>
 						<p className='text-xl text-seance-950 mb-6 leading-relaxed'>
-							I am dedicated to fostering relations and achieving your online
-							goals through tailored web solutions.
+							I am dedicated to fostering relations and achieving your goals through practical, data driven solutions.
 						</p>
 						<p className='mb-8'>
-							Your website is a valuable asset for your business and has the
-							potential to pay for itself. While anyone can build a website, it
-							takes a special eye to do it right. With my expertise, I go beyond
-							mere visual appeal and focus on crafting websites with a clear
-							purpose. Let&lsquo;s collaborate to transform your online presence
-							and achieve tangible results.
+							Your website is a working asset for your business, not an art project. Anyone can build a website. Few know how to build one that establishes credibility and gets real results. Every decision I make comes back to one question: does this actually help you.
 						</p>
 						<div>
 							<CalendlyDynamic className='btn text-white border-seance-900 bg-seance-900 shadow-md hover:bg-seance-950 hover:border-seance-950' />
