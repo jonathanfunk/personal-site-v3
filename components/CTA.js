@@ -8,7 +8,7 @@ const Hero = () => {
 					Ready to Discuss Your Project?
 				</h2>
 				<p className='text-seance-200 mb-8 leading-relaxed'>
-					Tell me what your website needs to do, and I'll tell you how I'd get it there. Schedule a call or email me at{' '}
+					Tell me what your website needs to do, and I&rsquo;ll tell you how I&rsquo;d get it there. Schedule a call or email me at{' '}
 					<a
 						href='mailto:web@jonathanfunk.ca'
 						className=' text-seance-300 hover:text-white'
