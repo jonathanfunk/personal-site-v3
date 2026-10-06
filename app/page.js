@@ -64,7 +64,7 @@ export default function Home() {
 							I am dedicated to fostering relations and achieving your goals through practical, data driven solutions.
 						</p>
 						<p className='mb-8'>
-							Your website is a working asset for your business, not an art project. Anyone can build a website. Few know how to build one that establishes credibility and gets real results. Every decision I make comes back to one question: does this actually help you.
+							Your website is a working asset for your business, not an art project. While anyone can build a website, few know how to build one that establishes credibility and gets real results. Every decision I make comes back to one question: does this actually help you. If you website isn't pulling it's weight, let's talk.
 						</p>
 						<div>
 							<CalendlyDynamic className='btn text-white border-seance-900 bg-seance-900 shadow-md hover:bg-seance-950 hover:border-seance-950' />
@@ -85,16 +85,7 @@ export default function Home() {
 								Featured Projects
 							</h2>
 							<p className='mb-8'>
-								I&lsquo;ve worked with diverse businesses, from solopreneurs to
-								medium-sized companies. These are a small selection of projects
-								I&lsquo;ve worked on as a web designer/developer at{' '}
-								<a
-									href='https://rtown.ca/'
-									target='_blank'
-									rel='noreferrer nofollow'
-								>
-									RTOWN
-								</a>
+								I've worked with diverse businesses, from solopreneurs to medium-sized companies, both directly and through agency partners. Every site here was made with a clear goal in mind.
 							</p>
 						</div>
 						<div className='grid gap-6 xl:grid-cols-2 mb-8'>
