@@ -9,10 +9,35 @@
 	a {
 		@apply text-seance-700 font-semibold hover:text-seance-900 transition-colors duration-500;
 	}
+	h1,
+	h2,
+	h3 {
+		text-wrap: balance;
+	}
+	p {
+		text-wrap: pretty;
+	}
 }
 
 @layer components {
 	.btn {
-		@apply inline-block text-center py-3 px-6 font-semibold text-base tracking-wider border-solid border rounded transition-colors duration-500;
+		@apply inline-block whitespace-nowrap text-center py-3 px-6 font-semibold text-base tracking-wider border-solid border rounded transition-colors duration-500;
 	}
+}
+
+/* Testimonial pagination: keep the small dots, but give each one a 26x40px
+   tap area so they are usable on touch screens. Kept outside @layer on
+   purpose: Swiper adds these classes at runtime, so Tailwind would purge them. */
+.swiper-pagination-bullets {
+	--swiper-pagination-bullet-size: 10px;
+	--swiper-pagination-bullet-horizontal-gap: 8px;
+	--swiper-pagination-bottom: 14px;
+}
+.swiper-pagination-bullet {
+	position: relative;
+}
+.swiper-pagination-bullet::after {
+	content: '';
+	position: absolute;
+	inset: -15px -8px;
 }

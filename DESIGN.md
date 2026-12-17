@@ -117,7 +117,7 @@ A single committed magenta-violet ramp carries the whole brand, from the palest 
 
 ### Primary
 - **Seance Violet** (#A626D3): The core brand hue — a vivid, energetic magenta-violet. Appears as the italic accent word in the hero ("website designer"), in the gradient hero background, and as the saturated heart of the ramp.
-- **Seance Deep** (#621A75): The action color. Backgrounds the primary "Book a Discovery Call" buttons and supplies borders on solid controls.
+- **Seance Deep** (#621A75): The action color. Backgrounds the primary "Book an Intro Call" buttons and supplies borders on solid controls.
 - **Seance Near-Black** (#270239): The anchor. Backgrounds the dark statistics band, the closing CTA, the footer, and project-card gradient overlays; also the color of body headings on light sections.
 
 ### Neutral
@@ -166,7 +166,7 @@ Softly lifted. Surfaces are calm and mostly flat; shadow is used sparingly and g
 
 ### Buttons
 - **Shape:** Gently squared corners (4px radius, `rounded`). Padding 12px 24px (`py-3 px-6`), semibold label text with 0.05em tracking.
-- **Primary ("Book a Discovery Call"):** Seance Deep (#621A75) background, white text, matching border, resting `shadow-md`. This is the conversion action and appears in every major section.
+- **Primary ("Book an Intro Call"):** Seance Deep (#621A75) background, white text, matching border, resting `shadow-md`. This is the conversion action and appears in every major section.
 - **Hover:** Deepens to Seance Near-Black (#270239) background and border over a 500ms color transition. No movement, no scale — just a confident darken.
 - **Inverse (on dark hero/CTA grounds):** White background, Seance Deep text; on hover flips to Seance Deep background with white text.
 - **Outline (on dark grounds):** Transparent with a white border and white text; on hover fills white with Seance Deep text. Used for the secondary "See Projects" path.
@@ -197,7 +197,7 @@ Softly lifted. Surfaces are calm and mostly flat; shadow is used sparingly and g
 - **Do** keep the split-screen signature (fixed violet hero + scrolling content column) as the desktop backbone; it is what makes this portfolio *not* interchangeable.
 - **Do** use Inter alone across weights (400 / 600 / 700) for all hierarchy, per **The One Family Rule**.
 - **Do** keep shadows soft and diffuse (`shadow-md` on CTAs, `shadow-xl` on cards), per **The Soft-Lift Rule**.
-- **Do** treat "Book a Discovery Call" as the primary action in every major section, with email and "See Projects" as the fallbacks.
+- **Do** treat "Book an Intro Call" as the primary action in every major section, with email and "See Projects" as the fallbacks.
 - **Do** verify text contrast: body copy must clear 4.5:1. Ink Body (#475569) on Violet Mist (#FBF4FF) passes; light-violet type (seance-200/300) is for large text on dark grounds only — never small body copy.
 
 ### Don't:

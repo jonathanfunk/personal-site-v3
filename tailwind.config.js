@@ -29,5 +29,11 @@ module.exports = {
 			},
 		},
 	},
-	plugins: [],
+	plugins: [
+		// Desktop split-screen on a short window (small laptops, browser chrome
+		// eating the height). Registered as a variant rather than a screen so the
+		// screens config stays simple and min-[…] / max-[…] variants keep working.
+		({ addVariant }) =>
+			addVariant('short', '@media (min-width: 1024px) and (max-height: 700px)'),
+	],
 };

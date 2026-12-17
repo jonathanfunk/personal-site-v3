@@ -2,7 +2,7 @@ import CalendlyDynamic from './CalendlyDynamic';
 
 const Hero = () => {
 	return (
-		<section className='bg-seance-950 px-7 py-20 lg:px-20 lg:py-36 flex justify-center'>
+		<section className='bg-seance-950 px-7 py-20 lg:px-12 lg:py-36 xl:px-20 flex justify-center'>
 			<div className='container max-w-xl text-center m-auto lg:m-0'>
 				<h2 className='text-3xl mb-6 text-white font-bold'>
 					Ready to Discuss Your Project?
@@ -18,7 +18,7 @@ const Hero = () => {
 					.
 				</p>
 				<div className='flex flex-col md:flex-row md:justify-center'>
-					<CalendlyDynamic className='btn text-seance-700 bg-white hover:bg-seance-900 hover:text-white hover:border-seance-900 mb-3 md:mr-6 md:mb-0' />
+					<CalendlyDynamic className='btn text-seance-700 bg-white hover:bg-seance-900 hover:text-white hover:border-seance-900' />
 				</div>
 			</div>
 		</section>

@@ -4,36 +4,175 @@
   "title": "Design System: Jonathan Funk — Web Designer",
   "extensions": {
     "colorMeta": {
-      "seance-500": { "role": "primary", "displayName": "Seance Violet", "canonical": "#A626D3", "tonalRamp": ["#270239", "#621A75", "#74198F", "#8C1CAF", "#A626D3", "#D479F9", "#E4ABFC", "#FBF4FF"] },
-      "seance-900": { "role": "primary", "displayName": "Seance Deep", "canonical": "#621A75", "tonalRamp": ["#270239", "#621A75", "#74198F", "#8C1CAF", "#A626D3", "#D479F9", "#E4ABFC", "#FBF4FF"] },
-      "seance-950": { "role": "primary", "displayName": "Seance Near-Black", "canonical": "#270239", "tonalRamp": ["#1a0226", "#270239", "#3d0a54", "#621A75", "#8C1CAF", "#A626D3", "#D479F9", "#FBF4FF"] },
-      "seance-50": { "role": "neutral", "displayName": "Violet Mist", "canonical": "#FBF4FF", "tonalRamp": ["#270239", "#621A75", "#8C1CAF", "#A626D3", "#D479F9", "#E4ABFC", "#EED0FE", "#FBF4FF"] },
-      "surface-slate": { "role": "neutral", "displayName": "Cool Paper", "canonical": "#F8FAFC", "tonalRamp": ["#0f172a", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#e2e8f0", "#F8FAFC"] },
-      "ink-body": { "role": "neutral", "displayName": "Ink Body", "canonical": "#475569", "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#f1f5f9"] }
+      "seance-500": {
+        "role": "primary",
+        "displayName": "Seance Violet",
+        "canonical": "#A626D3",
+        "tonalRamp": [
+          "#270239",
+          "#621A75",
+          "#74198F",
+          "#8C1CAF",
+          "#A626D3",
+          "#D479F9",
+          "#E4ABFC",
+          "#FBF4FF"
+        ]
+      },
+      "seance-900": {
+        "role": "primary",
+        "displayName": "Seance Deep",
+        "canonical": "#621A75",
+        "tonalRamp": [
+          "#270239",
+          "#621A75",
+          "#74198F",
+          "#8C1CAF",
+          "#A626D3",
+          "#D479F9",
+          "#E4ABFC",
+          "#FBF4FF"
+        ]
+      },
+      "seance-950": {
+        "role": "primary",
+        "displayName": "Seance Near-Black",
+        "canonical": "#270239",
+        "tonalRamp": [
+          "#1a0226",
+          "#270239",
+          "#3d0a54",
+          "#621A75",
+          "#8C1CAF",
+          "#A626D3",
+          "#D479F9",
+          "#FBF4FF"
+        ]
+      },
+      "seance-50": {
+        "role": "neutral",
+        "displayName": "Violet Mist",
+        "canonical": "#FBF4FF",
+        "tonalRamp": [
+          "#270239",
+          "#621A75",
+          "#8C1CAF",
+          "#A626D3",
+          "#D479F9",
+          "#E4ABFC",
+          "#EED0FE",
+          "#FBF4FF"
+        ]
+      },
+      "surface-slate": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "canonical": "#F8FAFC",
+        "tonalRamp": [
+          "#0f172a",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#F8FAFC"
+        ]
+      },
+      "ink-body": {
+        "role": "neutral",
+        "displayName": "Ink Body",
+        "canonical": "#475569",
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#f1f5f9"
+        ]
+      }
     },
     "typographyMeta": {
-      "display": { "displayName": "Display", "purpose": "Hero H1 only, with a Seance-Violet italic accent word." },
-      "headline": { "displayName": "Headline", "purpose": "Section titles (About, Featured Projects, CTA)." },
-      "stat": { "displayName": "Stat", "purpose": "Animated CountUp figures in the dark statistics band." },
-      "title": { "displayName": "Title", "purpose": "Testimonial quotes and project-card titles." },
-      "body": { "displayName": "Body", "purpose": "Long-form paragraphs in Ink Body; cap measure 65–75ch." },
-      "label": { "displayName": "Label", "purpose": "Button text and navigation links; 0.05em tracking." }
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero H1 only, with a Seance-Violet italic accent word."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles (About, Featured Projects, CTA)."
+      },
+      "stat": {
+        "displayName": "Stat",
+        "purpose": "Animated CountUp figures in the dark statistics band."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Testimonial quotes and project-card titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Long-form paragraphs in Ink Body; cap measure 65–75ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Button text and navigation links; 0.05em tracking."
+      }
     },
     "shadows": [
-      { "name": "button-lift", "value": "0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1)", "purpose": "Resting soft lift under primary CTAs (Tailwind shadow-md)." },
-      { "name": "card-lift", "value": "0 20px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1)", "purpose": "Pronounced-but-soft lift under project cards (Tailwind shadow-xl)." },
-      { "name": "mockup-drop", "value": "drop-shadow(0 4px 6px rgba(0,0,0,0.1))", "purpose": "Gentle separation for parallax device mockups (Tailwind drop-shadow-md)." }
+      {
+        "name": "button-lift",
+        "value": "0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1)",
+        "purpose": "Resting soft lift under primary CTAs (Tailwind shadow-md)."
+      },
+      {
+        "name": "card-lift",
+        "value": "0 20px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1)",
+        "purpose": "Pronounced-but-soft lift under project cards (Tailwind shadow-xl)."
+      },
+      {
+        "name": "mockup-drop",
+        "value": "drop-shadow(0 4px 6px rgba(0,0,0,0.1))",
+        "purpose": "Gentle separation for parallax device mockups (Tailwind drop-shadow-md)."
+      }
     ],
     "motion": [
-      { "name": "color-transition", "value": "color 500ms, background-color 500ms", "purpose": "Default hover on links and buttons — a calm 500ms darken/brighten, no movement." },
-      { "name": "image-zoom", "value": "transform 500ms", "purpose": "Project-card image scales to 110% on hover inside a clipped frame — the one lively motion." },
-      { "name": "nav-slide", "value": "transform 300ms ease-in-out", "purpose": "Mobile full-screen nav panel slide-in and hamburger-to-X." },
-      { "name": "parallax-scroll", "value": "framer-motion useScroll + useTransform", "purpose": "Opposing vertical parallax on the hero-banner device-mockup columns." }
+      {
+        "name": "color-transition",
+        "value": "color 500ms, background-color 500ms",
+        "purpose": "Default hover on links and buttons — a calm 500ms darken/brighten, no movement."
+      },
+      {
+        "name": "image-zoom",
+        "value": "transform 500ms",
+        "purpose": "Project-card image scales to 110% on hover inside a clipped frame — the one lively motion."
+      },
+      {
+        "name": "nav-slide",
+        "value": "transform 300ms ease-in-out",
+        "purpose": "Mobile full-screen nav panel slide-in and hamburger-to-X."
+      },
+      {
+        "name": "parallax-scroll",
+        "value": "framer-motion useScroll + useTransform",
+        "purpose": "Opposing vertical parallax on the hero-banner device-mockup columns."
+      }
     ],
     "breakpoints": [
-      { "name": "md", "value": "768px" },
-      { "name": "lg", "value": "1024px" },
-      { "name": "xl", "value": "1280px" }
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
     ]
   },
   "components": [
@@ -41,8 +180,8 @@
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "The 'Book a Discovery Call' conversion action; appears in every major section.",
-      "html": "<a class=\"ds-btn-primary\" href=\"#\">Book a Discovery Call</a>",
+      "description": "The 'Book an Intro Call' conversion action; appears in every major section.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Book an Intro Call</a>",
       "css": ".ds-btn-primary { display: inline-block; text-align: center; padding: 12px 24px; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 1rem; font-weight: 600; letter-spacing: 0.05em; color: #FFFFFF; background: #621A75; border: 1px solid #621A75; border-radius: 4px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1); text-decoration: none; transition: background-color 500ms, border-color 500ms; } .ds-btn-primary:hover { background: #270239; border-color: #270239; } .ds-btn-primary:focus-visible { outline: 2px solid #A626D3; outline-offset: 2px; }"
     },
     {
@@ -50,7 +189,7 @@
       "kind": "button",
       "refersTo": "button-inverse",
       "description": "Primary CTA rendered on the dark violet hero and CTA grounds.",
-      "html": "<a class=\"ds-btn-inverse\" href=\"#\">Book a Discovery Call</a>",
+      "html": "<a class=\"ds-btn-inverse\" href=\"#\">Book an Intro Call</a>",
       "css": ".ds-btn-inverse { display: inline-block; text-align: center; padding: 12px 24px; font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 1rem; font-weight: 600; letter-spacing: 0.05em; color: #8C1CAF; background: #FFFFFF; border: 1px solid #FFFFFF; border-radius: 4px; text-decoration: none; transition: background-color 500ms, color 500ms, border-color 500ms; } .ds-btn-inverse:hover { background: #621A75; color: #FFFFFF; border-color: #621A75; } .ds-btn-inverse:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 2px; }"
     },
     {
@@ -97,17 +236,33 @@
       "Craft-as-proof: the site is the best case study in the portfolio."
     ],
     "rules": [
-      { "name": "The One Violet Rule", "body": "The brand runs on a single hue. Do not introduce a second accent color for variety — variety comes from lightness and depth within the violet ramp.", "section": "colors" },
-      { "name": "The Warmth-Without-Cream Rule", "body": "Warmth is carried by the violet cast, typography, and voice — never by a beige/sand/parchment background. The page ground is a violet-tinted near-white (#FBF4FF).", "section": "colors" },
-      { "name": "The One Family Rule", "body": "Inter alone carries the system. No second sans, no bolted-on display serif. Contrast lives in weight and size, not in a second typeface.", "section": "typography" },
-      { "name": "The Soft-Lift Rule", "body": "Elevation is a cushion of air, not a hard edge. Prefer diffuse, low-opacity shadows; if depth needs emphasis, increase blur and spread before darkness.", "section": "elevation" }
+      {
+        "name": "The One Violet Rule",
+        "body": "The brand runs on a single hue. Do not introduce a second accent color for variety — variety comes from lightness and depth within the violet ramp.",
+        "section": "colors"
+      },
+      {
+        "name": "The Warmth-Without-Cream Rule",
+        "body": "Warmth is carried by the violet cast, typography, and voice — never by a beige/sand/parchment background. The page ground is a violet-tinted near-white (#FBF4FF).",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "Inter alone carries the system. No second sans, no bolted-on display serif. Contrast lives in weight and size, not in a second typeface.",
+        "section": "typography"
+      },
+      {
+        "name": "The Soft-Lift Rule",
+        "body": "Elevation is a cushion of air, not a hard edge. Prefer diffuse, low-opacity shadows; if depth needs emphasis, increase blur and spread before darkness.",
+        "section": "elevation"
+      }
     ],
     "dos": [
       "Do carry the brand on the single Seance Violet ramp — build variety from lightness and depth.",
       "Do keep the split-screen signature (fixed violet hero + scrolling content column) as the desktop backbone.",
       "Do use Inter alone across weights (400 / 600 / 700) for all hierarchy.",
       "Do keep shadows soft and diffuse (shadow-md on CTAs, shadow-xl on cards).",
-      "Do treat 'Book a Discovery Call' as the primary action in every major section, with email and 'See Projects' as fallbacks.",
+      "Do treat 'Book an Intro Call' as the primary action in every major section, with email and 'See Projects' as fallbacks.",
       "Do verify text contrast: body copy must clear 4.5:1; light-violet type is for large text on dark grounds only."
     ],
     "donts": [

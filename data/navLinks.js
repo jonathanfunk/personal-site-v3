@@ -4,7 +4,7 @@ const counters = [
   { href: '#testimonial', title: 'Testimonials' },
 	{
 		href: 'https://calendly.com/jonathan-funk/30-min',
-		title: 'Book a Discovery Call',
+		title: 'Book an Intro Call',
 	},
 ];
 

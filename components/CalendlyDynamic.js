@@ -6,7 +6,7 @@ const LoadingWrapper = ({ className }) => (
 		target='_blank'
 		className={className}
 	>
-		Book a Discovery Call
+		Book an Intro Call
 	</a>
 );
 
